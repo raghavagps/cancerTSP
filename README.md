@@ -7,7 +7,7 @@ It leverages RNA-Seq FPKM values to provide critical insights into the status of
 
 Data can be found in the release section of Github.
 
-This dataset can also be found on Zenodo at
+This dataset can also be found on Zenodo at https://doi.org/10.5281/zenodo.20116328
 
 
 ## About the Platform
